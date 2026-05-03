@@ -1,0 +1,6 @@
+{
+  "name": "CivicAI: Municipal Complaint Processor",
+  "description": "An AI-powered system that structures unstructured civic complaints into actionable municipal tasks.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
